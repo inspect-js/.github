@@ -69,6 +69,11 @@ const repos = edges.map(x => ({
 .filter(({ repo, isPrivate, pkg }) => pkg && !isPrivate && !repo.startsWith('.'))
 .sort();
 
+if (repos.length === 0) {
+	const withPkg = edges.filter((x) => x.node.object).length;
+	throw new Error(`no public ${org} repos with a package.json found (search returned ${edges.length} repos, ${withPkg} with a readable package.json); check that GH_TOKEN can read ${org}'s repos and their contents`);
+}
+
 const pkgs = {
 	predicates: [],
 	comparisons: [],

@@ -7,6 +7,7 @@ This github and [npm](https://npmjs.com/~inspect-js) organization houses JavaScr
 <br />
 
  - defined - [![github][github]](https://github.com/inspect-js/defined) - [![npm][npm]](https://npmjs.com/defined) - return the first argument that is `!== undefined`
+ - hastypes - [![github][github]](https://github.com/inspect-js/hastypes) - [![npm][npm]](https://npmjs.com/hastypes) - Does the given package have TypeScript types?
  - is-accessor-descriptor - [![github][github]](https://github.com/inspect-js/is-accessor-descriptor) - [![npm][npm]](https://npmjs.com/is-accessor-descriptor) - Returns true if a value has the characteristics of a valid JavaScript accessor descriptor.
  - is-arguments - [![github][github]](https://github.com/inspect-js/is-arguments) - [![npm][npm]](https://npmjs.com/is-arguments) - Is this an arguments object? It's a harder question than you think.
  - is-array-buffer - [![github][github]](https://github.com/inspect-js/is-array-buffer) - [![npm][npm]](https://npmjs.com/is-array-buffer) - Is this value a JS ArrayBuffer?
@@ -21,13 +22,13 @@ This github and [npm](https://npmjs.com/~inspect-js) organization houses JavaScr
  - is-data-view - [![github][github]](https://github.com/inspect-js/is-data-view) - [![npm][npm]](https://npmjs.com/is-data-view) - Is this value a JS DataView? This module works cross-realm/iframe, does not depend on `instanceof` or mutable properties, and despite ES6 Symbol.toStringTag.
  - is-date-object - [![github][github]](https://github.com/inspect-js/is-date-object) - [![npm][npm]](https://npmjs.com/is-date-object) - Is this value a JS Date object? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
  - is-descriptor - [![github][github]](https://github.com/inspect-js/is-descriptor) - [![npm][npm]](https://npmjs.com/is-descriptor) - Returns true if a value has the characteristics of a valid JavaScript descriptor. Works for data descriptors and accessor descriptors.
+ - is-document.all - [![github][github]](https://github.com/inspect-js/is-document.all) - [![npm][npm]](https://npmjs.com/is-document.all) - Is this value `document.all`, i.e. an object with the [[IsHTMLDDA]] internal slot?
  - is-finalizationregistry - [![github][github]](https://github.com/inspect-js/is-finalizationregistry) - [![npm][npm]](https://npmjs.com/is-finalizationregistry) - Is this value a JS FinalizationRegistry? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
  - is-generator-function - [![github][github]](https://github.com/inspect-js/is-generator-function) - [![npm][npm]](https://npmjs.com/is-generator-function) - Determine if a function is a native generator function.
  - is-map - [![github][github]](https://github.com/inspect-js/is-map) - [![npm][npm]](https://npmjs.com/is-map) - Is this value a JS Map? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
  - is-negative-zero - [![github][github]](https://github.com/inspect-js/is-negative-zero) - [![npm][npm]](https://npmjs.com/is-negative-zero) - Is this value negative zero? === will lie to you
  - is-number-object - [![github][github]](https://github.com/inspect-js/is-number-object) - [![npm][npm]](https://npmjs.com/is-number-object) - Is this value a JS Number object? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
  - is-object - [![github][github]](https://github.com/inspect-js/is-object) - [![npm][npm]](https://npmjs.com/is-object) - Checks whether a value is an object
- - is-package-root - [![github][github]](https://github.com/inspect-js/is-package-root) - [![npm][npm]](https://npmjs.com/is-package-root) - Is this directory path the root of a package?
  - is-regex - [![github][github]](https://github.com/inspect-js/is-regex) - [![npm][npm]](https://npmjs.com/is-regex) - Is this value a JS regex? Works cross-realm/iframe, and despite ES6 @@toStringTag
  - is-registered-symbol - [![github][github]](https://github.com/inspect-js/is-registered-symbol) - [![npm][npm]](https://npmjs.com/is-registered-symbol) - Is this value a Symbol stored in the global cross-realm Symbol registry?
  - is-set - [![github][github]](https://github.com/inspect-js/is-set) - [![npm][npm]](https://npmjs.com/is-set) - Is this value a JS Set? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
@@ -39,6 +40,8 @@ This github and [npm](https://npmjs.com/~inspect-js) organization houses JavaScr
  - is-weakref - [![github][github]](https://github.com/inspect-js/is-weakref) - [![npm][npm]](https://npmjs.com/is-weakref) - Is this value a JS WeakRef? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
  - is-weakset - [![github][github]](https://github.com/inspect-js/is-weakset) - [![npm][npm]](https://npmjs.com/is-weakset) - Is this value a JS WeakSet? This module works cross-realm/iframe, and despite ES6 @@toStringTag.
  - is-well-known-symbol - [![github][github]](https://github.com/inspect-js/is-well-known-symbol) - [![npm][npm]](https://npmjs.com/is-well-known-symbol) - Is this value a well-known Symbol?
+ - is-whatwg-url - [![github][github]](https://github.com/inspect-js/is-whatwg-url) - [![npm][npm]](https://npmjs.com/is-whatwg-url) - Is this value a WHATWG-standard URL object?
+ - was-staged-publish - [![github][github]](https://github.com/inspect-js/was-staged-publish) - [![npm][npm]](https://npmjs.com/was-staged-publish) - Determine, from an npm packument, whether a published version was a staged publish (and thus 2FA-approved by a human)
 
 </details>
 
@@ -76,6 +79,7 @@ This github and [npm](https://npmjs.com/~inspect-js) organization houses JavaScr
  - has-private-fields - [![github][github]](https://github.com/inspect-js/has-private-fields) - [![npm][npm]](https://npmjs.com/has-private-fields) - Determine if the JS environment has private fields (`class { #x; }`) support.
  - has-property-descriptors - [![github][github]](https://github.com/inspect-js/has-property-descriptors) - [![npm][npm]](https://npmjs.com/has-property-descriptors) - Does the environment have full property descriptor support? Handles IE 8's broken defineProperty/gOPD.
  - has-proto - [![github][github]](https://github.com/inspect-js/has-proto) - [![npm][npm]](https://npmjs.com/has-proto) - Does this environment have the ability to get the [[Prototype]] of an object on creation with `__proto__`?
+ - has-resizable-array-buffers - [![github][github]](https://github.com/inspect-js/has-resizable-array-buffers) - [![npm][npm]](https://npmjs.com/has-resizable-array-buffers) - Does the current environment have support for resizable `ArrayBuffer`s?
  - has-strict-mode - [![github][github]](https://github.com/inspect-js/has-strict-mode) - [![npm][npm]](https://npmjs.com/has-strict-mode) - Does the current JS environment have strict mode? ES5+ should; but let's not assume.
  - has-symbols - [![github][github]](https://github.com/inspect-js/has-symbols) - [![npm][npm]](https://npmjs.com/has-symbols) - Determine if the JS environment has Symbol support. Supports spec, or shams.
  - has-template-literals - [![github][github]](https://github.com/inspect-js/has-template-literals) - [![npm][npm]](https://npmjs.com/has-template-literals) - Determine if the JS environment has template literal support.
@@ -83,6 +87,8 @@ This github and [npm](https://npmjs.com/~inspect-js) organization houses JavaScr
  - has-typed-arrays - [![github][github]](https://github.com/inspect-js/has-typed-arrays) - [![npm][npm]](https://npmjs.com/has-typed-arrays) - Does this environment have JS Typed Arrays?
  - hasown - [![github][github]](https://github.com/inspect-js/hasOwn) - [![npm][npm]](https://npmjs.com/hasown) - A robust, ES3 compatible, "has own property" predicate.
  - node-exports-info - [![github][github]](https://github.com/inspect-js/node-exports-info) - [![npm][npm]](https://npmjs.com/node-exports-info) - Info about node `exports` field support: version ranges, categories, etc.
+ - node-imports-info - [![github][github]](https://github.com/inspect-js/node-imports-info) - [![npm][npm]](https://npmjs.com/node-imports-info) - Info about node `imports` field support: version ranges, categories, etc.
+ - node-package-field-info - [![github][github]](https://github.com/inspect-js/node-package-field-info) - [![npm][npm]](https://npmjs.com/node-package-field-info) - Shared core for node-exports-info and node-imports-info: maps node version ranges to feature categories and looks up per-category flags.
  - supports-preserve-symlinks-flag - [![github][github]](https://github.com/inspect-js/node-supports-preserve-symlinks-flag) - [![npm][npm]](https://npmjs.com/supports-preserve-symlinks-flag) - Determine if the current node version supports the `--preserve-symlinks` flag.
 
 </details>

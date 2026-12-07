@@ -88,7 +88,7 @@ repos.forEach((x) => {
 	} else if (x.repo.includes('inspect') || /^(?:which|get|array-buffer|typed-array|data-view)-/.test(x.repo)) {
 		pkgs.describe.push(x);
 		pkgs.describe.sort(sortRepo);
-	} else if (x.repo.startsWith('is-') || x.repo.endsWith('defined')) {
+	} else if (x.repo.startsWith('is-') || x.repo.endsWith('defined') || x.repo === 'hastypes' || x.repo === 'was-staged-publish') {
 		pkgs.predicates.push(x);
 		pkgs.predicates.sort(sortRepo);
 	} else {

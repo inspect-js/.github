@@ -9,6 +9,10 @@ permissions:
 
 cache-mode: read
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   profile:
     name: 'generate profile contents'
@@ -28,6 +32,8 @@ jobs:
             raw.githubusercontent.com:443
             registry.npmjs.org:443
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - uses: ljharb/actions/node/install@main
         with:
           skip-install: true

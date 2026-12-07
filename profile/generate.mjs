@@ -14,6 +14,9 @@ async function getResponse(cursor = '') {
 	return graphql(
 		`
 		{
+			viewer {
+				login
+			}
 			search(query: "org:${org}", type: REPOSITORY, first: 100 ${cursor ? `after:${JSON.stringify(cursor)}` : ''}) {
 				pageInfo {
 					hasNextPage
@@ -55,8 +58,10 @@ async function getPackageData(repo) {
 const edges = [];
 let hasNextPage = true;
 let cursor = '';
+let viewer;
 while (hasNextPage) {
 	const response = await getResponse(cursor);
+	viewer = response.viewer.login;
 	({ hasNextPage, endCursor: cursor } = response.search.pageInfo);
 	edges.push(...response.search.edges);
 }
@@ -71,7 +76,7 @@ const repos = edges.map(x => ({
 
 if (repos.length === 0) {
 	const withPkg = edges.filter((x) => x.node.object).length;
-	throw new Error(`no public ${org} repos with a package.json found (search returned ${edges.length} repos, ${withPkg} with a readable package.json); check that GH_TOKEN can read ${org}'s repos and their contents`);
+	throw new Error(`no public ${org} repos with a package.json found (search as \`${viewer}\` returned ${edges.length} repos, ${withPkg} with a readable package.json); check that GH_TOKEN can read ${org}'s repos and their contents`);
 }
 
 const pkgs = {

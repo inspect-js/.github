@@ -63,9 +63,10 @@ while (hasNextPage) {
 
 const repos = edges.map(x => ({
 	repo: x.node.nameWithOwner.slice(org.length + 1),
+	isPrivate: x.node.isPrivate,
 	pkg: x.node.object ? JSON.parse(x.node.object.text) : undefined,
 }))
-.filter(({ repo: x, pkg }) => pkg && !x.isPrivate && !x.startsWith('.'))
+.filter(({ repo, isPrivate, pkg }) => pkg && !isPrivate && !repo.startsWith('.'))
 .sort();
 
 const pkgs = {
